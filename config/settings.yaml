@@ -1,0 +1,10 @@
+api:
+  base_url: "https://api.pandascore.co"
+  timeout: 30
+
+paths:
+  raw_data: "data/raw"
+  interim_data: "data/interim"
+  processed_data: "data/processed"
+  models: "models"
+  reports: "reports"
