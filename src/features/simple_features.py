@@ -44,6 +44,7 @@ def build_features(df: pd.DataFrame) -> pd.DataFrame:
         t1_win = row["team1_win"]
         current_time = row["begin_at"]
 
+        # Initialize teams
         for t in [t1, t2]:
             if t not in team_stats:
                 team_stats[t] = {
@@ -57,11 +58,13 @@ def build_features(df: pd.DataFrame) -> pd.DataFrame:
         t1_stats = team_stats[t1]
         t2_stats = team_stats[t2]
 
-        # Overall winrate
+        # === Pre-match features ===
+
+        # Winrate
         t1_wr = t1_stats["wins"] / t1_stats["matches"] if t1_stats["matches"] > 0 else 0.5
         t2_wr = t2_stats["wins"] / t2_stats["matches"] if t2_stats["matches"] > 0 else 0.5
 
-        # Rolling form
+        # Rolling
         t1_recent_5 = rolling_wr(t1_stats["history"], 5)
         t2_recent_5 = rolling_wr(t2_stats["history"], 5)
 
@@ -76,7 +79,7 @@ def build_features(df: pd.DataFrame) -> pd.DataFrame:
         t2_elo = t2_stats["elo"]
         elo_diff = t1_elo - t2_elo
 
-        # Head-to-head
+        # H2H
         h2h_key = (t1, t2)
         h2h = h2h_stats[h2h_key]
         h2h_t1_wr = h2h["a_wins"] / h2h["matches"] if h2h["matches"] > 0 else 0.5
@@ -86,18 +89,30 @@ def build_features(df: pd.DataFrame) -> pd.DataFrame:
         t1_matches = t1_stats["matches"]
         t2_matches = t2_stats["matches"]
 
-        # Rest / activity
+        # Rest
         t1_days_since = safe_days_since(t1_stats["last_seen"], current_time)
         t2_days_since = safe_days_since(t2_stats["last_seen"], current_time)
 
-        # Tournament / format context
+        # Context
         tier_num = safe_tier_value(row.get("tournament_tier"))
         bo = row.get("number_of_games")
         bo = int(bo) if pd.notna(bo) else 1
 
+        # === Correct Score Target (NEW) ===
+        team1_score = row.get("team1_score")
+        team2_score = row.get("team2_score")
+
+        correct_score_label = None
+        if pd.notna(team1_score) and pd.notna(team2_score):
+            score_pair = f"{int(team1_score)}-{int(team2_score)}"
+            if score_pair in {"2-0", "2-1", "1-2", "0-2"}:
+                correct_score_label = score_pair
+
+        # === Build row ===
         new_row = row.to_dict()
         new_row.update(
             {
+                # existing features
                 "team1_winrate": t1_wr,
                 "team2_winrate": t2_wr,
                 "winrate_diff": t1_wr - t2_wr,
@@ -133,11 +148,15 @@ def build_features(df: pd.DataFrame) -> pd.DataFrame:
                 "is_bo1": 1 if bo == 1 else 0,
                 "is_bo3": 1 if bo == 3 else 0,
                 "is_bo5": 1 if bo == 5 else 0,
+
+                # NEW TARGET
+                "correct_score_label": correct_score_label,
             }
         )
+
         rows.append(new_row)
 
-        # Update after match
+        # === Update stats AFTER match ===
         t1_stats["matches"] += 1
         t2_stats["matches"] += 1
 
@@ -177,22 +196,8 @@ def main() -> None:
     features_df.to_parquet(OUTPUT_PATH, index=False)
 
     print(f"Saved features dataset: {OUTPUT_PATH}")
-    cols = [
-        "team1_name",
-        "team2_name",
-        "team1_winrate",
-        "team2_winrate",
-        "team1_recent_winrate_20",
-        "team2_recent_winrate_20",
-        "elo_diff",
-        "h2h_team1_winrate",
-        "h2h_matches_played",
-        "team1_days_since_last_match",
-        "team2_days_since_last_match",
-        "tournament_tier_num",
-        "team1_win",
-    ]
-    print(features_df[cols].head())
+    print("\nSample:")
+    print(features_df.head())
 
 
 if __name__ == "__main__":
