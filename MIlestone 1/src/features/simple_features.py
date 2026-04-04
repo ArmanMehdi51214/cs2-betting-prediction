@@ -1,0 +1,156 @@
+from __future__ import annotations
+
+from collections import defaultdict
+from pathlib import Path
+
+import pandas as pd
+
+
+INPUT_PATH = "data/interim/match_level_dataset.parquet"
+OUTPUT_PATH = "data/processed/features_dataset.parquet"
+
+
+def rolling_wr(history: list[int], n: int) -> float:
+    if not history:
+        return 0.5
+    vals = history[-n:]
+    return sum(vals) / len(vals)
+
+
+def build_features(df: pd.DataFrame) -> pd.DataFrame:
+    df = df.copy().sort_values("begin_at").reset_index(drop=True)
+
+    team_stats: dict[int, dict] = {}
+    h2h_stats: dict[tuple[int, int], dict] = defaultdict(lambda: {"a_wins": 0, "matches": 0})
+
+    rows = []
+
+    for _, row in df.iterrows():
+        t1 = row["team1_id"]
+        t2 = row["team2_id"]
+        t1_win = row["team1_win"]
+
+        for t in [t1, t2]:
+            if t not in team_stats:
+                team_stats[t] = {
+                    "wins": 0,
+                    "matches": 0,
+                    "history": [],
+                    "elo": 1500.0,
+                }
+
+        t1_stats = team_stats[t1]
+        t2_stats = team_stats[t2]
+
+        # Head-to-head key is directional for current row ordering
+        h2h_key = (t1, t2)
+        h2h = h2h_stats[h2h_key]
+        h2h_t1_wr = h2h["a_wins"] / h2h["matches"] if h2h["matches"] > 0 else 0.5
+
+        # Overall / recent form
+        t1_wr = t1_stats["wins"] / t1_stats["matches"] if t1_stats["matches"] > 0 else 0.5
+        t2_wr = t2_stats["wins"] / t2_stats["matches"] if t2_stats["matches"] > 0 else 0.5
+
+        t1_recent_5 = rolling_wr(t1_stats["history"], 5)
+        t2_recent_5 = rolling_wr(t2_stats["history"], 5)
+
+        t1_recent_10 = rolling_wr(t1_stats["history"], 10)
+        t2_recent_10 = rolling_wr(t2_stats["history"], 10)
+
+        # Elo
+        t1_elo = t1_stats["elo"]
+        t2_elo = t2_stats["elo"]
+        elo_diff = t1_elo - t2_elo
+
+        # Tournament / match metadata
+        tier_map = {"s": 5, "a": 4, "b": 3, "c": 2, "d": 1}
+        tournament_tier_raw = str(row.get("tournament_tier")).lower() if pd.notna(row.get("tournament_tier")) else ""
+        tournament_tier_num = tier_map.get(tournament_tier_raw, 0)
+
+        bo = row.get("number_of_games")
+        bo = int(bo) if pd.notna(bo) else 1
+
+        new_row = row.to_dict()
+        new_row.update(
+            {
+                "team1_winrate": t1_wr,
+                "team2_winrate": t2_wr,
+                "winrate_diff": t1_wr - t2_wr,
+                "team1_recent_winrate_5": t1_recent_5,
+                "team2_recent_winrate_5": t2_recent_5,
+                "recent_winrate_diff_5": t1_recent_5 - t2_recent_5,
+                "team1_recent_winrate_10": t1_recent_10,
+                "team2_recent_winrate_10": t2_recent_10,
+                "recent_winrate_diff_10": t1_recent_10 - t2_recent_10,
+                "team1_matches_played": t1_stats["matches"],
+                "team2_matches_played": t2_stats["matches"],
+                "matches_played_diff": t1_stats["matches"] - t2_stats["matches"],
+                "team1_elo": t1_elo,
+                "team2_elo": t2_elo,
+                "elo_diff": elo_diff,
+                "h2h_team1_winrate": h2h_t1_wr,
+                "tournament_tier_num": tournament_tier_num,
+                "is_bo1": 1 if bo == 1 else 0,
+                "is_bo3": 1 if bo == 3 else 0,
+                "is_bo5": 1 if bo == 5 else 0,
+            }
+        )
+        rows.append(new_row)
+
+        # Update stats after match
+        t1_stats["matches"] += 1
+        t2_stats["matches"] += 1
+
+        expected_t1 = 1 / (1 + 10 ** ((t2_elo - t1_elo) / 400))
+        k = 20
+
+        if t1_win == 1:
+            actual_t1 = 1
+            t1_stats["wins"] += 1
+            t1_stats["history"].append(1)
+            t2_stats["history"].append(0)
+            h2h_stats[(t1, t2)]["a_wins"] += 1
+        elif t1_win == 0:
+            actual_t1 = 0
+            t1_stats["history"].append(0)
+            t2_stats["history"].append(1)
+            t2_stats["wins"] += 1
+            # reverse direction record
+            h2h_stats[(t2, t1)]["a_wins"] += 1
+        else:
+            actual_t1 = 0.5
+
+        h2h_stats[(t1, t2)]["matches"] += 1
+        h2h_stats[(t2, t1)]["matches"] += 1
+
+        t1_stats["elo"] = t1_elo + k * (actual_t1 - expected_t1)
+        t2_stats["elo"] = t2_elo + k * ((1 - actual_t1) - (1 - expected_t1))
+
+    return pd.DataFrame(rows)
+
+
+def main() -> None:
+    df = pd.read_parquet(INPUT_PATH)
+    features_df = build_features(df)
+
+    Path("data/processed").mkdir(parents=True, exist_ok=True)
+    features_df.to_parquet(OUTPUT_PATH, index=False)
+
+    cols = [
+        "team1_name",
+        "team2_name",
+        "team1_winrate",
+        "team2_winrate",
+        "team1_recent_winrate_5",
+        "team2_recent_winrate_5",
+        "elo_diff",
+        "h2h_team1_winrate",
+        "tournament_tier_num",
+        "team1_win",
+    ]
+    print(f"Saved features dataset: {OUTPUT_PATH}")
+    print(features_df[cols].head())
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,34 @@
+[
+  {
+    "id": 138309,
+    "name": "bond1e",
+    "location": "LT",
+    "players": [],
+    "slug": "bond1e",
+    "modified_at": "2026-03-18T15:32:43Z",
+    "acronym": "BND",
+    "image_url": null,
+    "dark_mode_image_url": null,
+    "current_videogame": {
+      "id": 3,
+      "name": "Counter-Strike",
+      "slug": "cs-go"
+    }
+  },
+  {
+    "id": 138307,
+    "name": "FIGHTERS",
+    "location": "RU",
+    "players": [],
+    "slug": "fighters",
+    "modified_at": "2026-03-18T15:26:23Z",
+    "acronym": "FGT",
+    "image_url": null,
+    "dark_mode_image_url": null,
+    "current_videogame": {
+      "id": 3,
+      "name": "Counter-Strike",
+      "slug": "cs-go"
+    }
+  }
+]

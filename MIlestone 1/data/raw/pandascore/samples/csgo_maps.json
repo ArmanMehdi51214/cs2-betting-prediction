@@ -1,0 +1,14 @@
+[
+  {
+    "id": 31,
+    "name": "Ancient",
+    "slug": "ancient",
+    "image_url": "https://cdn-api.pandascore.co/images/csgo/map/image/31/EoWEJNuVQAEtMa2-1024x576.jpg"
+  },
+  {
+    "id": 30,
+    "name": "Anubis",
+    "slug": "anubis",
+    "image_url": "https://cdn-api.pandascore.co/images/csgo/map/image/30/anubisCS.jpg"
+  }
+]

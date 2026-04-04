@@ -1,0 +1,330 @@
+[
+  {
+    "videogame_version": null,
+    "begin_at": "2026-03-20T21:30:00Z",
+    "game_advantage": null,
+    "live": {
+      "supported": false,
+      "url": null,
+      "opens_at": null
+    },
+    "draw": false,
+    "tournament_id": 20409,
+    "serie": {
+      "id": 10321,
+      "name": "",
+      "year": 2026,
+      "begin_at": "2026-03-13T21:00:00Z",
+      "end_at": "2026-04-03T22:00:00Z",
+      "winner_id": null,
+      "winner_type": "Team",
+      "slug": "cs-go-gamers-club-liga-serie-a-march-2026",
+      "modified_at": "2026-03-13T12:48:12Z",
+      "league_id": 4554,
+      "season": "March",
+      "full_name": "March 2026"
+    },
+    "end_at": null,
+    "scheduled_at": "2026-03-20T21:30:00Z",
+    "winner_type": "Team",
+    "videogame": {
+      "id": 3,
+      "name": "Counter-Strike",
+      "slug": "cs-go"
+    },
+    "detailed_stats": false,
+    "modified_at": "2026-03-18T15:48:37Z",
+    "league": {
+      "id": 4554,
+      "name": "Gamers Club Liga Série A",
+      "url": null,
+      "slug": "cs-go-gamers-club-liga-serie-a",
+      "modified_at": "2022-08-12T14:23:59Z",
+      "image_url": "https://cdn-api.pandascore.co/images/league/image/4554/Liga_Gamers_Club_SSrie_A_logo.png"
+    },
+    "match_type": "best_of",
+    "rescheduled": false,
+    "status": "not_started",
+    "results": [
+      {
+        "team_id": 135505,
+        "score": 0
+      },
+      {
+        "team_id": 137687,
+        "score": 0
+      }
+    ],
+    "serie_id": 10321,
+    "opponents": [
+      {
+        "type": "Team",
+        "opponent": {
+          "id": 135505,
+          "name": "RED Canids Academy",
+          "location": "BR",
+          "slug": "red-canids-academy",
+          "modified_at": "2026-03-13T13:02:27Z",
+          "acronym": "RED.A",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/135505/red_canids_cs_go.png",
+          "dark_mode_image_url": null
+        }
+      },
+      {
+        "type": "Team",
+        "opponent": {
+          "id": 137687,
+          "name": "METANOIA",
+          "location": "BR",
+          "slug": "metanoiagg",
+          "modified_at": "2026-03-16T18:38:28Z",
+          "acronym": null,
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137687/894px_metanoia_allmode.png",
+          "dark_mode_image_url": null
+        }
+      }
+    ],
+    "original_scheduled_at": "2026-03-20T21:30:00Z",
+    "league_id": 4554,
+    "videogame_title": {
+      "id": 13,
+      "name": "Counter-Strike 2",
+      "slug": "cs-2",
+      "videogame_id": 3
+    },
+    "forfeit": false,
+    "winner": null,
+    "games": [
+      {
+        "complete": false,
+        "id": 210040,
+        "position": 1,
+        "status": "not_started",
+        "length": null,
+        "finished": false,
+        "match_id": 1405082,
+        "begin_at": null,
+        "detailed_stats": false,
+        "end_at": null,
+        "forfeit": false,
+        "winner_type": "Team",
+        "winner": {
+          "id": null,
+          "type": "Team"
+        }
+      },
+      {
+        "complete": false,
+        "id": 210041,
+        "position": 2,
+        "status": "not_started",
+        "length": null,
+        "finished": false,
+        "match_id": 1405082,
+        "begin_at": null,
+        "detailed_stats": false,
+        "end_at": null,
+        "forfeit": false,
+        "winner_type": "Team",
+        "winner": {
+          "id": null,
+          "type": "Team"
+        }
+      },
+      {
+        "complete": false,
+        "id": 210042,
+        "position": 3,
+        "status": "not_started",
+        "length": null,
+        "finished": false,
+        "match_id": 1405082,
+        "begin_at": null,
+        "detailed_stats": false,
+        "end_at": null,
+        "forfeit": false,
+        "winner_type": "Team",
+        "winner": {
+          "id": null,
+          "type": "Team"
+        }
+      }
+    ],
+    "id": 1405082,
+    "winner_id": null,
+    "name": "Winners match: RED.A vs METANOIA",
+    "tournament": {
+      "id": 20409,
+      "name": "Group A",
+      "type": "online",
+      "country": null,
+      "begin_at": "2026-03-16T19:15:00Z",
+      "detailed_stats": false,
+      "end_at": "2026-03-23T23:00:00Z",
+      "winner_id": null,
+      "winner_type": "Team",
+      "slug": "cs-go-gamers-club-liga-serie-a-march-2026-group-a",
+      "serie_id": 10321,
+      "modified_at": "2026-03-18T15:48:25Z",
+      "league_id": 4554,
+      "prizepool": null,
+      "tier": "d",
+      "has_bracket": true,
+      "region": "SA",
+      "live_supported": false
+    },
+    "number_of_games": 3,
+    "slug": "red-canids-academy-vs-metanoia-2026-03-20",
+    "streams_list": []
+  },
+  {
+    "videogame_version": null,
+    "begin_at": "2026-04-10T17:30:00Z",
+    "game_advantage": null,
+    "live": {
+      "supported": false,
+      "url": null,
+      "opens_at": null
+    },
+    "draw": false,
+    "tournament_id": 20496,
+    "serie": {
+      "id": 10365,
+      "name": "Closed Qualifier",
+      "year": 2026,
+      "begin_at": "2026-03-20T16:00:00Z",
+      "end_at": "2026-04-10T21:00:00Z",
+      "winner_id": null,
+      "winner_type": "Team",
+      "slug": "cs-go-lorgar-rankings-closed-qualifier-1-2026",
+      "modified_at": "2026-03-18T15:38:27Z",
+      "league_id": 5515,
+      "season": "1",
+      "full_name": "Closed Qualifier season 1 2026"
+    },
+    "end_at": null,
+    "scheduled_at": "2026-04-10T17:30:00Z",
+    "winner_type": "Team",
+    "videogame": {
+      "id": 3,
+      "name": "Counter-Strike",
+      "slug": "cs-go"
+    },
+    "detailed_stats": true,
+    "modified_at": "2026-03-18T15:38:27Z",
+    "league": {
+      "id": 5515,
+      "name": "LORGAR RANKINGS",
+      "url": null,
+      "slug": "cs-go-lorgar-rankings",
+      "modified_at": "2026-03-18T15:02:29Z",
+      "image_url": null
+    },
+    "match_type": "best_of",
+    "rescheduled": false,
+    "status": "not_started",
+    "results": [],
+    "serie_id": 10365,
+    "opponents": [],
+    "original_scheduled_at": "2026-04-10T17:30:00Z",
+    "league_id": 5515,
+    "videogame_title": {
+      "id": 13,
+      "name": "Counter-Strike 2",
+      "slug": "cs-2",
+      "videogame_id": 3
+    },
+    "forfeit": false,
+    "winner": null,
+    "games": [
+      {
+        "complete": false,
+        "id": 210034,
+        "position": 1,
+        "status": "not_started",
+        "length": null,
+        "finished": false,
+        "match_id": 1404970,
+        "begin_at": null,
+        "detailed_stats": true,
+        "end_at": null,
+        "forfeit": false,
+        "winner_type": "Team",
+        "winner": {
+          "id": null,
+          "type": "Team"
+        }
+      },
+      {
+        "complete": false,
+        "id": 210035,
+        "position": 2,
+        "status": "not_started",
+        "length": null,
+        "finished": false,
+        "match_id": 1404970,
+        "begin_at": null,
+        "detailed_stats": true,
+        "end_at": null,
+        "forfeit": false,
+        "winner_type": "Team",
+        "winner": {
+          "id": null,
+          "type": "Team"
+        }
+      },
+      {
+        "complete": false,
+        "id": 210036,
+        "position": 3,
+        "status": "not_started",
+        "length": null,
+        "finished": false,
+        "match_id": 1404970,
+        "begin_at": null,
+        "detailed_stats": true,
+        "end_at": null,
+        "forfeit": false,
+        "winner_type": "Team",
+        "winner": {
+          "id": null,
+          "type": "Team"
+        }
+      }
+    ],
+    "id": 1404970,
+    "winner_id": null,
+    "name": "Lower bracket semifinal 2: TBD vs TBD",
+    "tournament": {
+      "id": 20496,
+      "name": "Play-In",
+      "type": "online",
+      "country": null,
+      "begin_at": "2026-04-06T15:00:00Z",
+      "detailed_stats": true,
+      "end_at": "2026-04-10T21:00:00Z",
+      "winner_id": null,
+      "winner_type": "Team",
+      "slug": "cs-go-lorgar-rankings-closed-qualifier-1-2026-play-in",
+      "serie_id": 10365,
+      "modified_at": "2026-03-18T15:38:27Z",
+      "league_id": 5515,
+      "prizepool": null,
+      "tier": "d",
+      "has_bracket": true,
+      "region": "EEU",
+      "live_supported": false
+    },
+    "number_of_games": 3,
+    "slug": "2026-04-10-a3f334a2-2426-4558-b91a-4460e52d4b57",
+    "streams_list": [
+      {
+        "main": true,
+        "language": "en",
+        "embed_url": "https://player.kick.com/starladder",
+        "official": true,
+        "raw_url": "https://kick.com/starladder"
+      }
+    ]
+  }
+]
