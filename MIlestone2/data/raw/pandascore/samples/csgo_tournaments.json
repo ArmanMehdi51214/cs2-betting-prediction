@@ -1,0 +1,1019 @@
+[
+  {
+    "id": 20496,
+    "name": "Play-In",
+    "type": "online",
+    "matches": [
+      {
+        "id": 1404921,
+        "name": "Upper bracket quarterfinal 1: TBD vs TBD",
+        "status": "not_started",
+        "live": {
+          "supported": false,
+          "url": null,
+          "opens_at": null
+        },
+        "begin_at": "2026-04-06T15:00:00Z",
+        "detailed_stats": true,
+        "end_at": null,
+        "forfeit": false,
+        "winner_id": null,
+        "winner_type": "Team",
+        "draw": false,
+        "slug": "2026-04-06-e0945d99-f978-4f6d-a9b6-2152b15f231c",
+        "modified_at": "2026-03-18T15:38:27Z",
+        "tournament_id": 20496,
+        "match_type": "best_of",
+        "number_of_games": 3,
+        "scheduled_at": "2026-04-06T15:00:00Z",
+        "original_scheduled_at": "2026-04-06T15:00:00Z",
+        "game_advantage": null,
+        "streams_list": [
+          {
+            "main": true,
+            "language": "en",
+            "embed_url": "https://player.kick.com/starladder",
+            "official": true,
+            "raw_url": "https://kick.com/starladder"
+          }
+        ],
+        "rescheduled": false
+      },
+      {
+        "id": 1404922,
+        "name": "Upper bracket quarterfinal 2: TBD vs TBD",
+        "status": "not_started",
+        "live": {
+          "supported": false,
+          "url": null,
+          "opens_at": null
+        },
+        "begin_at": "2026-04-06T17:30:00Z",
+        "detailed_stats": true,
+        "end_at": null,
+        "forfeit": false,
+        "winner_id": null,
+        "winner_type": "Team",
+        "draw": false,
+        "slug": "2026-04-06-157d0c8a-6418-44a9-a0a3-c60cb1e8813e",
+        "modified_at": "2026-03-18T15:38:27Z",
+        "tournament_id": 20496,
+        "match_type": "best_of",
+        "number_of_games": 3,
+        "scheduled_at": "2026-04-06T17:30:00Z",
+        "original_scheduled_at": "2026-04-06T17:30:00Z",
+        "game_advantage": null,
+        "streams_list": [
+          {
+            "main": true,
+            "language": "en",
+            "embed_url": "https://player.kick.com/starladder",
+            "official": true,
+            "raw_url": "https://kick.com/starladder"
+          }
+        ],
+        "rescheduled": false
+      },
+      {
+        "id": 1404923,
+        "name": "Upper bracket quarterfinal 3: TBD vs TBD",
+        "status": "not_started",
+        "live": {
+          "supported": false,
+          "url": null,
+          "opens_at": null
+        },
+        "begin_at": "2026-04-07T15:00:00Z",
+        "detailed_stats": true,
+        "end_at": null,
+        "forfeit": false,
+        "winner_id": null,
+        "winner_type": "Team",
+        "draw": false,
+        "slug": "2026-04-07-3c80edda-d180-4a03-a789-328b829995ce",
+        "modified_at": "2026-03-18T15:38:27Z",
+        "tournament_id": 20496,
+        "match_type": "best_of",
+        "number_of_games": 3,
+        "scheduled_at": "2026-04-07T15:00:00Z",
+        "original_scheduled_at": "2026-04-07T15:00:00Z",
+        "game_advantage": null,
+        "streams_list": [
+          {
+            "main": true,
+            "language": "en",
+            "embed_url": "https://player.kick.com/starladder",
+            "official": true,
+            "raw_url": "https://kick.com/starladder"
+          }
+        ],
+        "rescheduled": false
+      },
+      {
+        "id": 1404926,
+        "name": "Upper bracket quarterfinal 4: TBD vs TBD",
+        "status": "not_started",
+        "live": {
+          "supported": false,
+          "url": null,
+          "opens_at": null
+        },
+        "begin_at": "2026-04-07T17:30:00Z",
+        "detailed_stats": true,
+        "end_at": null,
+        "forfeit": false,
+        "winner_id": null,
+        "winner_type": "Team",
+        "draw": false,
+        "slug": "2026-04-07-191c7f53-874f-4118-ab21-165f3d42aaf1",
+        "modified_at": "2026-03-18T15:38:27Z",
+        "tournament_id": 20496,
+        "match_type": "best_of",
+        "number_of_games": 3,
+        "scheduled_at": "2026-04-07T17:30:00Z",
+        "original_scheduled_at": "2026-04-07T17:30:00Z",
+        "game_advantage": null,
+        "streams_list": [
+          {
+            "main": true,
+            "language": "en",
+            "embed_url": "https://player.kick.com/starladder",
+            "official": true,
+            "raw_url": "https://kick.com/starladder"
+          }
+        ],
+        "rescheduled": false
+      },
+      {
+        "id": 1404947,
+        "name": "Lower bracket quarterfinal 1: TBD vs TBD",
+        "status": "not_started",
+        "live": {
+          "supported": false,
+          "url": null,
+          "opens_at": null
+        },
+        "begin_at": "2026-04-08T15:00:00Z",
+        "detailed_stats": true,
+        "end_at": null,
+        "forfeit": false,
+        "winner_id": null,
+        "winner_type": "Team",
+        "draw": false,
+        "slug": "2026-04-08-58b53abc-02e4-4277-8002-4aa076058636",
+        "modified_at": "2026-03-18T15:38:27Z",
+        "tournament_id": 20496,
+        "match_type": "best_of",
+        "number_of_games": 3,
+        "scheduled_at": "2026-04-08T15:00:00Z",
+        "original_scheduled_at": "2026-04-08T15:00:00Z",
+        "game_advantage": null,
+        "streams_list": [
+          {
+            "main": true,
+            "language": "en",
+            "embed_url": "https://player.kick.com/starladder",
+            "official": true,
+            "raw_url": "https://kick.com/starladder"
+          }
+        ],
+        "rescheduled": false
+      },
+      {
+        "id": 1404948,
+        "name": "Lower bracket quarterfinal 2: TBD vs TBD",
+        "status": "not_started",
+        "live": {
+          "supported": false,
+          "url": null,
+          "opens_at": null
+        },
+        "begin_at": "2026-04-08T17:30:00Z",
+        "detailed_stats": true,
+        "end_at": null,
+        "forfeit": false,
+        "winner_id": null,
+        "winner_type": "Team",
+        "draw": false,
+        "slug": "2026-04-08-89dfc5cf-7e11-4e92-9499-ba8d17165d46",
+        "modified_at": "2026-03-18T15:38:27Z",
+        "tournament_id": 20496,
+        "match_type": "best_of",
+        "number_of_games": 3,
+        "scheduled_at": "2026-04-08T17:30:00Z",
+        "original_scheduled_at": "2026-04-08T17:30:00Z",
+        "game_advantage": null,
+        "streams_list": [
+          {
+            "main": true,
+            "language": "en",
+            "embed_url": "https://player.kick.com/starladder",
+            "official": true,
+            "raw_url": "https://kick.com/starladder"
+          }
+        ],
+        "rescheduled": false
+      },
+      {
+        "id": 1404927,
+        "name": "Upper bracket semifinal 1: TBD vs TBD",
+        "status": "not_started",
+        "live": {
+          "supported": false,
+          "url": null,
+          "opens_at": null
+        },
+        "begin_at": "2026-04-09T15:00:00Z",
+        "detailed_stats": true,
+        "end_at": null,
+        "forfeit": false,
+        "winner_id": null,
+        "winner_type": "Team",
+        "draw": false,
+        "slug": "2026-04-09-2e835233-1e1a-4733-9dae-348034f3ff30",
+        "modified_at": "2026-03-18T15:38:27Z",
+        "tournament_id": 20496,
+        "match_type": "best_of",
+        "number_of_games": 3,
+        "scheduled_at": "2026-04-09T15:00:00Z",
+        "original_scheduled_at": "2026-04-09T15:00:00Z",
+        "game_advantage": null,
+        "streams_list": [
+          {
+            "main": true,
+            "language": "en",
+            "embed_url": "https://player.kick.com/starladder",
+            "official": true,
+            "raw_url": "https://kick.com/starladder"
+          }
+        ],
+        "rescheduled": false
+      },
+      {
+        "id": 1404946,
+        "name": "Upper bracket semifinal 2: TBD vs TBD",
+        "status": "not_started",
+        "live": {
+          "supported": false,
+          "url": null,
+          "opens_at": null
+        },
+        "begin_at": "2026-04-09T17:30:00Z",
+        "detailed_stats": true,
+        "end_at": null,
+        "forfeit": false,
+        "winner_id": null,
+        "winner_type": "Team",
+        "draw": false,
+        "slug": "2026-04-09-7ef7fb49-7567-4087-9286-89d48f439444",
+        "modified_at": "2026-03-18T15:38:27Z",
+        "tournament_id": 20496,
+        "match_type": "best_of",
+        "number_of_games": 3,
+        "scheduled_at": "2026-04-09T17:30:00Z",
+        "original_scheduled_at": "2026-04-09T17:30:00Z",
+        "game_advantage": null,
+        "streams_list": [
+          {
+            "main": true,
+            "language": "en",
+            "embed_url": "https://player.kick.com/starladder",
+            "official": true,
+            "raw_url": "https://kick.com/starladder"
+          }
+        ],
+        "rescheduled": false
+      },
+      {
+        "id": 1404958,
+        "name": "Lower bracket semifinal 1: TBD vs TBD",
+        "status": "not_started",
+        "live": {
+          "supported": false,
+          "url": null,
+          "opens_at": null
+        },
+        "begin_at": "2026-04-10T15:00:00Z",
+        "detailed_stats": true,
+        "end_at": null,
+        "forfeit": false,
+        "winner_id": null,
+        "winner_type": "Team",
+        "draw": false,
+        "slug": "2026-04-10-46d42401-4654-4122-add8-dd4a9bba45c0",
+        "modified_at": "2026-03-18T15:38:27Z",
+        "tournament_id": 20496,
+        "match_type": "best_of",
+        "number_of_games": 3,
+        "scheduled_at": "2026-04-10T15:00:00Z",
+        "original_scheduled_at": "2026-04-10T15:00:00Z",
+        "game_advantage": null,
+        "streams_list": [
+          {
+            "main": true,
+            "language": "en",
+            "embed_url": "https://player.kick.com/starladder",
+            "official": true,
+            "raw_url": "https://kick.com/starladder"
+          }
+        ],
+        "rescheduled": false
+      },
+      {
+        "id": 1404970,
+        "name": "Lower bracket semifinal 2: TBD vs TBD",
+        "status": "not_started",
+        "live": {
+          "supported": false,
+          "url": null,
+          "opens_at": null
+        },
+        "begin_at": "2026-04-10T17:30:00Z",
+        "detailed_stats": true,
+        "end_at": null,
+        "forfeit": false,
+        "winner_id": null,
+        "winner_type": "Team",
+        "draw": false,
+        "slug": "2026-04-10-a3f334a2-2426-4558-b91a-4460e52d4b57",
+        "modified_at": "2026-03-18T15:38:27Z",
+        "tournament_id": 20496,
+        "match_type": "best_of",
+        "number_of_games": 3,
+        "scheduled_at": "2026-04-10T17:30:00Z",
+        "original_scheduled_at": "2026-04-10T17:30:00Z",
+        "game_advantage": null,
+        "streams_list": [
+          {
+            "main": true,
+            "language": "en",
+            "embed_url": "https://player.kick.com/starladder",
+            "official": true,
+            "raw_url": "https://kick.com/starladder"
+          }
+        ],
+        "rescheduled": false
+      }
+    ],
+    "country": null,
+    "begin_at": "2026-04-06T15:00:00Z",
+    "detailed_stats": true,
+    "end_at": "2026-04-10T21:00:00Z",
+    "winner_id": null,
+    "winner_type": "Team",
+    "teams": [],
+    "slug": "cs-go-lorgar-rankings-closed-qualifier-1-2026-play-in",
+    "serie_id": 10365,
+    "serie": {
+      "id": 10365,
+      "name": "Closed Qualifier",
+      "year": 2026,
+      "begin_at": "2026-03-20T16:00:00Z",
+      "end_at": "2026-04-10T21:00:00Z",
+      "winner_id": null,
+      "winner_type": "Team",
+      "slug": "cs-go-lorgar-rankings-closed-qualifier-1-2026",
+      "modified_at": "2026-03-18T15:38:27Z",
+      "league_id": 5515,
+      "season": "1",
+      "full_name": "Closed Qualifier season 1 2026"
+    },
+    "modified_at": "2026-03-18T15:38:27Z",
+    "videogame": {
+      "id": 3,
+      "name": "Counter-Strike",
+      "slug": "cs-go"
+    },
+    "league_id": 5515,
+    "league": {
+      "id": 5515,
+      "name": "LORGAR RANKINGS",
+      "url": null,
+      "slug": "cs-go-lorgar-rankings",
+      "modified_at": "2026-03-18T15:02:29Z",
+      "image_url": null
+    },
+    "prizepool": null,
+    "tier": "d",
+    "videogame_title": {
+      "id": 13,
+      "name": "Counter-Strike 2",
+      "slug": "cs-2",
+      "videogame_id": 3
+    },
+    "has_bracket": true,
+    "region": "EEU",
+    "live_supported": false,
+    "expected_roster": []
+  },
+  {
+    "id": 20495,
+    "name": "Group D",
+    "type": "online",
+    "matches": [
+      {
+        "id": 1404876,
+        "name": "ASTRAL vs DAL",
+        "status": "not_started",
+        "live": {
+          "supported": false,
+          "url": null,
+          "opens_at": null
+        },
+        "begin_at": "2026-03-26T16:00:00Z",
+        "detailed_stats": true,
+        "end_at": null,
+        "forfeit": false,
+        "winner_id": null,
+        "winner_type": "Team",
+        "draw": false,
+        "slug": "astral-vs-daluyong-2026-03-26",
+        "modified_at": "2026-03-18T15:38:27Z",
+        "tournament_id": 20495,
+        "match_type": "best_of",
+        "number_of_games": 3,
+        "scheduled_at": "2026-03-26T16:00:00Z",
+        "original_scheduled_at": "2026-03-26T16:00:00Z",
+        "game_advantage": null,
+        "streams_list": [
+          {
+            "main": true,
+            "language": "en",
+            "embed_url": "https://player.kick.com/starladder",
+            "official": true,
+            "raw_url": "https://kick.com/starladder"
+          }
+        ],
+        "rescheduled": false
+      },
+      {
+        "id": 1404877,
+        "name": "HS vs DRAMA",
+        "status": "not_started",
+        "live": {
+          "supported": false,
+          "url": null,
+          "opens_at": null
+        },
+        "begin_at": "2026-03-26T18:30:00Z",
+        "detailed_stats": true,
+        "end_at": null,
+        "forfeit": false,
+        "winner_id": null,
+        "winner_type": "Team",
+        "draw": false,
+        "slug": "hyperspirit-vs-drama-esports-2026-03-26",
+        "modified_at": "2026-03-18T15:38:27Z",
+        "tournament_id": 20495,
+        "match_type": "best_of",
+        "number_of_games": 3,
+        "scheduled_at": "2026-03-26T18:30:00Z",
+        "original_scheduled_at": "2026-03-26T18:30:00Z",
+        "game_advantage": null,
+        "streams_list": [
+          {
+            "main": true,
+            "language": "en",
+            "embed_url": "https://player.kick.com/starladder",
+            "official": true,
+            "raw_url": "https://kick.com/starladder"
+          }
+        ],
+        "rescheduled": false
+      },
+      {
+        "id": 1404898,
+        "name": "Winners match: TBD vs TBD",
+        "status": "not_started",
+        "live": {
+          "supported": false,
+          "url": null,
+          "opens_at": null
+        },
+        "begin_at": "2026-03-27T16:00:00Z",
+        "detailed_stats": true,
+        "end_at": null,
+        "forfeit": false,
+        "winner_id": null,
+        "winner_type": "Team",
+        "draw": false,
+        "slug": "2026-03-27-cf360607-1d44-441b-b0e3-8b718f7723af",
+        "modified_at": "2026-03-18T15:38:27Z",
+        "tournament_id": 20495,
+        "match_type": "best_of",
+        "number_of_games": 3,
+        "scheduled_at": "2026-03-27T16:00:00Z",
+        "original_scheduled_at": "2026-03-27T16:00:00Z",
+        "game_advantage": null,
+        "streams_list": [
+          {
+            "main": true,
+            "language": "en",
+            "embed_url": "https://player.kick.com/starladder",
+            "official": true,
+            "raw_url": "https://kick.com/starladder"
+          }
+        ],
+        "rescheduled": false
+      },
+      {
+        "id": 1404908,
+        "name": "Elimination match: TBD vs TBD",
+        "status": "not_started",
+        "live": {
+          "supported": false,
+          "url": null,
+          "opens_at": null
+        },
+        "begin_at": "2026-03-27T18:30:00Z",
+        "detailed_stats": true,
+        "end_at": null,
+        "forfeit": false,
+        "winner_id": null,
+        "winner_type": "Team",
+        "draw": false,
+        "slug": "2026-03-27-d1db7ec7-5a4a-4e9e-8a5b-9b880598b588",
+        "modified_at": "2026-03-18T15:38:27Z",
+        "tournament_id": 20495,
+        "match_type": "best_of",
+        "number_of_games": 3,
+        "scheduled_at": "2026-03-27T18:30:00Z",
+        "original_scheduled_at": "2026-03-27T18:30:00Z",
+        "game_advantage": null,
+        "streams_list": [
+          {
+            "main": true,
+            "language": "en",
+            "embed_url": "https://player.kick.com/starladder",
+            "official": true,
+            "raw_url": "https://kick.com/starladder"
+          }
+        ],
+        "rescheduled": false
+      },
+      {
+        "id": 1404909,
+        "name": "Decider match: TBD vs TBD",
+        "status": "not_started",
+        "live": {
+          "supported": false,
+          "url": null,
+          "opens_at": null
+        },
+        "begin_at": "2026-03-29T17:30:00Z",
+        "detailed_stats": true,
+        "end_at": null,
+        "forfeit": false,
+        "winner_id": null,
+        "winner_type": "Team",
+        "draw": false,
+        "slug": "2026-03-29-9d9be98d-69d4-4daa-8442-796a7a4c289f",
+        "modified_at": "2026-03-18T15:38:27Z",
+        "tournament_id": 20495,
+        "match_type": "best_of",
+        "number_of_games": 3,
+        "scheduled_at": "2026-03-29T17:30:00Z",
+        "original_scheduled_at": "2026-03-29T17:30:00Z",
+        "game_advantage": null,
+        "streams_list": [
+          {
+            "main": true,
+            "language": "en",
+            "embed_url": "https://player.kick.com/starladder",
+            "official": true,
+            "raw_url": "https://kick.com/starladder"
+          }
+        ],
+        "rescheduled": false
+      }
+    ],
+    "country": null,
+    "begin_at": "2026-03-26T16:00:00Z",
+    "detailed_stats": true,
+    "end_at": "2026-03-29T21:00:00Z",
+    "winner_id": null,
+    "winner_type": "Team",
+    "teams": [
+      {
+        "id": 133988,
+        "name": "HyperSpirit",
+        "location": "RO",
+        "slug": "hyperspirit",
+        "modified_at": "2026-03-18T15:35:07Z",
+        "acronym": "HS",
+        "image_url": "https://cdn-api.pandascore.co/images/team/image/133988/172px_hyper_spirit_2024_allmode.png",
+        "dark_mode_image_url": null
+      },
+      {
+        "id": 137440,
+        "name": "ASTRAL",
+        "location": "",
+        "slug": "astral",
+        "modified_at": "2026-03-18T17:05:25Z",
+        "acronym": null,
+        "image_url": "https://cdn-api.pandascore.co/images/team/image/137440/265px_astral_esports_lightmode.png",
+        "dark_mode_image_url": "https://cdn-api.pandascore.co/dark_images/team/dark_image/137440/265px_astral_esports_darkmode.png"
+      },
+      {
+        "id": 138146,
+        "name": "Drama eSports",
+        "location": "",
+        "slug": "drama-esports",
+        "modified_at": "2026-03-18T15:35:08Z",
+        "acronym": "DRAMA",
+        "image_url": "https://cdn-api.pandascore.co/images/team/image/138146/800px_drama_esports_allmode.png",
+        "dark_mode_image_url": null
+      },
+      {
+        "id": 138183,
+        "name": "DALUYONG",
+        "location": "",
+        "slug": "daluyong",
+        "modified_at": "2026-03-18T15:35:09Z",
+        "acronym": "DAL",
+        "image_url": null,
+        "dark_mode_image_url": null
+      }
+    ],
+    "slug": "cs-go-lorgar-rankings-closed-qualifier-1-2026-group-d",
+    "serie_id": 10365,
+    "serie": {
+      "id": 10365,
+      "name": "Closed Qualifier",
+      "year": 2026,
+      "begin_at": "2026-03-20T16:00:00Z",
+      "end_at": "2026-04-10T21:00:00Z",
+      "winner_id": null,
+      "winner_type": "Team",
+      "slug": "cs-go-lorgar-rankings-closed-qualifier-1-2026",
+      "modified_at": "2026-03-18T15:38:27Z",
+      "league_id": 5515,
+      "season": "1",
+      "full_name": "Closed Qualifier season 1 2026"
+    },
+    "modified_at": "2026-03-18T15:38:27Z",
+    "videogame": {
+      "id": 3,
+      "name": "Counter-Strike",
+      "slug": "cs-go"
+    },
+    "league_id": 5515,
+    "league": {
+      "id": 5515,
+      "name": "LORGAR RANKINGS",
+      "url": null,
+      "slug": "cs-go-lorgar-rankings",
+      "modified_at": "2026-03-18T15:02:29Z",
+      "image_url": null
+    },
+    "prizepool": null,
+    "tier": "d",
+    "videogame_title": {
+      "id": 13,
+      "name": "Counter-Strike 2",
+      "slug": "cs-2",
+      "videogame_id": 3
+    },
+    "has_bracket": true,
+    "region": "EEU",
+    "live_supported": false,
+    "expected_roster": [
+      {
+        "team": {
+          "id": 133988,
+          "name": "HyperSpirit",
+          "location": "RO",
+          "slug": "hyperspirit",
+          "modified_at": "2026-03-18T15:35:07Z",
+          "acronym": "HS",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/133988/172px_hyper_spirit_2024_allmode.png",
+          "dark_mode_image_url": null
+        },
+        "players": [
+          {
+            "active": true,
+            "id": 25383,
+            "name": "ragga",
+            "role": null,
+            "slug": "ragga",
+            "modified_at": "2026-03-18T15:35:07Z",
+            "age": 25,
+            "birthday": "2000-03-29",
+            "first_name": "Cosmin",
+            "last_name": "Teodorescu",
+            "nationality": "RO",
+            "image_url": "https://cdn-api.pandascore.co/images/player/image/25383/p41579.png"
+          },
+          {
+            "active": true,
+            "id": 35039,
+            "name": "ADRON",
+            "role": null,
+            "slug": "adron",
+            "modified_at": "2026-03-18T15:35:07Z",
+            "age": 24,
+            "birthday": "2002-01-01",
+            "first_name": "Roberto",
+            "last_name": "Paun",
+            "nationality": "RO",
+            "image_url": null
+          },
+          {
+            "active": true,
+            "id": 36588,
+            "name": "Ciocardau",
+            "role": null,
+            "slug": "ciocardau",
+            "modified_at": "2026-03-18T15:35:07Z",
+            "age": 25,
+            "birthday": "2000-10-27",
+            "first_name": "Daniel-Cătălin",
+            "last_name": "Purice",
+            "nationality": "RO",
+            "image_url": null
+          },
+          {
+            "active": true,
+            "id": 36590,
+            "name": "d1maje",
+            "role": null,
+            "slug": "d1maje",
+            "modified_at": "2026-03-18T15:35:07Z",
+            "age": 24,
+            "birthday": null,
+            "first_name": "Tudor ",
+            "last_name": "Aparaschivei",
+            "nationality": "RO",
+            "image_url": null
+          },
+          {
+            "active": true,
+            "id": 36591,
+            "name": "starplajerz",
+            "role": null,
+            "slug": "starplajerz",
+            "modified_at": "2026-03-18T15:35:07Z",
+            "age": 22,
+            "birthday": null,
+            "first_name": "Gyorfy ",
+            "last_name": "Gabriel",
+            "nationality": "RO",
+            "image_url": null
+          }
+        ]
+      },
+      {
+        "team": {
+          "id": 137440,
+          "name": "ASTRAL",
+          "location": "",
+          "slug": "astral",
+          "modified_at": "2026-03-18T17:05:25Z",
+          "acronym": null,
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137440/265px_astral_esports_lightmode.png",
+          "dark_mode_image_url": "https://cdn-api.pandascore.co/dark_images/team/dark_image/137440/265px_astral_esports_darkmode.png"
+        },
+        "players": [
+          {
+            "active": true,
+            "id": 24559,
+            "name": "gxx-",
+            "role": null,
+            "slug": "gxx",
+            "modified_at": "2026-03-18T17:05:25Z",
+            "age": 26,
+            "birthday": "1999-05-03",
+            "first_name": "Genc",
+            "last_name": "Kolgeci",
+            "nationality": "XK",
+            "image_url": null
+          },
+          {
+            "active": true,
+            "id": 39561,
+            "name": "RaY5ive",
+            "role": null,
+            "slug": "ray5ive",
+            "modified_at": "2026-03-18T15:35:08Z",
+            "age": 21,
+            "birthday": null,
+            "first_name": "Roland",
+            "last_name": "Siminejev",
+            "nationality": "LT",
+            "image_url": null
+          },
+          {
+            "active": true,
+            "id": 40655,
+            "name": "swiz",
+            "role": null,
+            "slug": "swiz",
+            "modified_at": "2026-03-18T17:05:25Z",
+            "age": 21,
+            "birthday": "2004-07-12",
+            "first_name": "Oliwier ",
+            "last_name": "Janus",
+            "nationality": "PL",
+            "image_url": null
+          },
+          {
+            "active": true,
+            "id": 62007,
+            "name": "Neqy",
+            "role": null,
+            "slug": "neqy",
+            "modified_at": "2026-03-18T15:35:08Z",
+            "age": 19,
+            "birthday": null,
+            "first_name": "Artjom ",
+            "last_name": "Sahnjuk",
+            "nationality": "EE",
+            "image_url": null
+          },
+          {
+            "active": true,
+            "id": 62008,
+            "name": "meowpop",
+            "role": null,
+            "slug": "meowpop",
+            "modified_at": "2026-03-18T15:35:08Z",
+            "age": 18,
+            "birthday": null,
+            "first_name": "Aleksandrs ",
+            "last_name": "Berezjuks",
+            "nationality": "LV",
+            "image_url": null
+          }
+        ]
+      },
+      {
+        "team": {
+          "id": 138146,
+          "name": "Drama eSports",
+          "location": "",
+          "slug": "drama-esports",
+          "modified_at": "2026-03-18T15:35:08Z",
+          "acronym": "DRAMA",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138146/800px_drama_esports_allmode.png",
+          "dark_mode_image_url": null
+        },
+        "players": [
+          {
+            "active": true,
+            "id": 33500,
+            "name": "choiv7",
+            "role": null,
+            "slug": "choiv7",
+            "modified_at": "2026-03-18T15:35:08Z",
+            "age": 26,
+            "birthday": "1999-12-27",
+            "first_name": "Ivan",
+            "last_name": "Zivkovic",
+            "nationality": "RS",
+            "image_url": null
+          },
+          {
+            "active": true,
+            "id": 33717,
+            "name": "andr1x",
+            "role": null,
+            "slug": "andr1x",
+            "modified_at": "2026-03-18T15:35:08Z",
+            "age": 28,
+            "birthday": "1998-01-10",
+            "first_name": "Andrija",
+            "last_name": "Ljubić",
+            "nationality": "RS",
+            "image_url": null
+          },
+          {
+            "active": true,
+            "id": 51393,
+            "name": "dojca",
+            "role": null,
+            "slug": "dojca",
+            "modified_at": "2026-03-18T15:35:08Z",
+            "age": 20,
+            "birthday": null,
+            "first_name": "Dusan",
+            "last_name": "Dojcinovic",
+            "nationality": "RS",
+            "image_url": null
+          },
+          {
+            "active": true,
+            "id": 55087,
+            "name": "miwo",
+            "role": null,
+            "slug": "miwo",
+            "modified_at": "2026-03-18T15:35:08Z",
+            "age": 21,
+            "birthday": null,
+            "first_name": "Miro",
+            "last_name": "Marjanovic",
+            "nationality": "ME",
+            "image_url": null
+          },
+          {
+            "active": true,
+            "id": 61944,
+            "name": "nopzy",
+            "role": null,
+            "slug": "nopzy",
+            "modified_at": "2026-03-18T15:35:08Z",
+            "age": 22,
+            "birthday": null,
+            "first_name": "Mladjan ",
+            "last_name": "Mamojka",
+            "nationality": "RS",
+            "image_url": null
+          }
+        ]
+      },
+      {
+        "team": {
+          "id": 138183,
+          "name": "DALUYONG",
+          "location": "",
+          "slug": "daluyong",
+          "modified_at": "2026-03-18T15:35:09Z",
+          "acronym": "DAL",
+          "image_url": null,
+          "dark_mode_image_url": null
+        },
+        "players": [
+          {
+            "active": true,
+            "id": 26652,
+            "name": "Aaron",
+            "role": null,
+            "slug": "aaron-4ff40ea3-bb37-47a0-b553-bd83d6ca1402",
+            "modified_at": "2026-03-18T15:35:08Z",
+            "age": 27,
+            "birthday": "1999-02-24",
+            "first_name": "Áron",
+            "last_name": "Homoki",
+            "nationality": "HU",
+            "image_url": null
+          },
+          {
+            "active": true,
+            "id": 27683,
+            "name": "aidKiT",
+            "role": null,
+            "slug": "aidkit-be00610c-f0d1-4c0a-b615-88d8f300f2ca",
+            "modified_at": "2026-03-18T15:35:08Z",
+            "age": 24,
+            "birthday": "2001-06-13",
+            "first_name": "Jane ",
+            "last_name": "Apostolski",
+            "nationality": "MK",
+            "image_url": null
+          },
+          {
+            "active": true,
+            "id": 29152,
+            "name": "Svedjehed",
+            "role": null,
+            "slug": "svedjehed",
+            "modified_at": "2026-03-18T15:35:09Z",
+            "age": 22,
+            "birthday": "2003-07-22",
+            "first_name": "Leo ",
+            "last_name": "Svedjehed",
+            "nationality": "SE",
+            "image_url": "https://cdn-api.pandascore.co/images/player/image/29152/svedjehed_at_leo_vegas_open.png"
+          },
+          {
+            "active": true,
+            "id": 49427,
+            "name": "noleN",
+            "role": null,
+            "slug": "nolen",
+            "modified_at": "2026-03-18T15:35:09Z",
+            "age": 20,
+            "birthday": null,
+            "first_name": "Nolen",
+            "last_name": "Vida",
+            "nationality": "HU",
+            "image_url": null
+          },
+          {
+            "active": true,
+            "id": 63695,
+            "name": "esor",
+            "role": null,
+            "slug": "esor",
+            "modified_at": "2026-03-18T15:35:08Z",
+            "age": 23,
+            "birthday": null,
+            "first_name": "Alexander",
+            "last_name": "Tóth",
+            "nationality": "HU",
+            "image_url": null
+          }
+        ]
+      }
+    ]
+  }
+]
