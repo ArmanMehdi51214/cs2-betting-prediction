@@ -1,0 +1,42 @@
+[
+  {
+    "active": true,
+    "id": 64977,
+    "name": "2kelo",
+    "role": null,
+    "slug": "2kelo",
+    "modified_at": "2026-03-18T17:11:29Z",
+    "age": null,
+    "birthday": null,
+    "first_name": null,
+    "last_name": null,
+    "nationality": "RO",
+    "image_url": null,
+    "current_videogame": {
+      "id": 3,
+      "name": "Counter-Strike",
+      "slug": "cs-go"
+    },
+    "current_team": null
+  },
+  {
+    "active": true,
+    "id": 64976,
+    "name": "drgsk",
+    "role": null,
+    "slug": "drgsk",
+    "modified_at": "2026-03-18T17:11:29Z",
+    "age": null,
+    "birthday": null,
+    "first_name": null,
+    "last_name": null,
+    "nationality": "RO",
+    "image_url": null,
+    "current_videogame": {
+      "id": 3,
+      "name": "Counter-Strike",
+      "slug": "cs-go"
+    },
+    "current_team": null
+  }
+]

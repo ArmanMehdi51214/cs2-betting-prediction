@@ -6,6 +6,8 @@ from typing import Any
 import joblib
 import pandas as pd
 
+from src.inference.veto import VetoEngine
+
 
 MATCH_MODEL_PATH = Path("models/match_winner_xgb.joblib")
 SCORE_MODEL_PATH = Path("models/correct_score_xgb.joblib")
@@ -40,6 +42,8 @@ class HybridPredictor:
 
         self.match_df = pd.read_parquet(match_features_path)
         self.map_df = pd.read_parquet(map_features_path)
+
+        self.veto_engine = VetoEngine()
 
     @staticmethod
     def _find_latest_row(
@@ -149,6 +153,7 @@ class HybridPredictor:
         map_winner = self._predict_map_probs(map_row, team1_name, team2_name)
         totals = self._derive_totals(correct_score)
         handicap = self._derive_handicap(correct_score, team1_name, team2_name)
+        veto = self.veto_engine.predict(team1_name, team2_name)
 
         predicted_winner = (
             team1_name
@@ -169,6 +174,7 @@ class HybridPredictor:
             "map_winner": map_winner,
             "totals": totals,
             "handicap": handicap,
+            "veto": veto,
         }
 
 

@@ -27,6 +27,22 @@ def extract_team_ids(match: dict[str, Any]) -> tuple[int | None, int | None]:
     return t1, t2
 
 
+def extract_map_name(game: dict[str, Any]) -> str | None:
+    map_data = game.get("map")
+
+    if isinstance(map_data, dict):
+        map_name = map_data.get("name")
+    elif isinstance(map_data, str):
+        map_name = map_data
+    else:
+        map_name = None
+
+    if map_name is None:
+        return None
+
+    return str(map_name).strip().lower()
+
+
 def build_map_rows(
     raw_matches: list[dict[str, Any]],
     match_features_df: pd.DataFrame,
@@ -62,6 +78,7 @@ def build_map_rows(
             position = game.get("position")
             game_begin_at = game.get("begin_at")
             game_end_at = game.get("end_at")
+            map_name = extract_map_name(game)
 
             if game_status != "finished":
                 continue
@@ -77,6 +94,7 @@ def build_map_rows(
             row = {
                 "match_id": match_id,
                 "game_id": game_id,
+                "map_name": map_name,
                 "map_position": position,
                 "game_begin_at": game_begin_at,
                 "game_end_at": game_end_at,
@@ -116,21 +134,24 @@ def main() -> None:
     print(f"Saved map-level dataset to {OUTPUT_PATH}")
     print(f"Rows: {len(map_df)}")
     print(f"Columns: {len(map_df.columns)}")
+
     if not map_df.empty:
         print("\nSample:")
-        print(
-            map_df[
-                [
-                    "match_id",
-                    "game_id",
-                    "map_position",
-                    "team1_name",
-                    "team2_name",
-                    "map_team1_win",
-                    "game_begin_at",
-                ]
-            ].head()
-        )
+        sample_cols = [
+            "match_id",
+            "game_id",
+            "map_name",
+            "map_position",
+            "team1_name",
+            "team2_name",
+            "map_team1_win",
+            "game_begin_at",
+        ]
+        existing_cols = [c for c in sample_cols if c in map_df.columns]
+        print(map_df[existing_cols].head())
+
+        print("\nMap name coverage:")
+        print(map_df["map_name"].value_counts(dropna=False).head(15))
 
 
 if __name__ == "__main__":
